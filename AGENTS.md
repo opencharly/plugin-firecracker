@@ -25,7 +25,7 @@ lease.
 - `candy/plugin-firecracker/schema/firecracker.cue` — the self-contained served schema.
 - `candy/plugin-firecracker/params/cue_types_gen.go` — **generated**; never hand-edit.
 - `charly.yml` — the project manifest + the `check-firecracker-host` witness bed.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 
 ## Load these skills first (R0)
 
@@ -113,7 +113,7 @@ lease.
 ## Landing
 
 - PR-only; the org-required `charly/pr-validator` arms native auto-merge on PASS, and
-  `tag-on-merge` mints the CalVer tag + writes `CHANGELOG/<CalVer>.md` from the PR body. Direct
+  `tag-on-merge` mints the CalVer tag; the PR body is the squash commit. Direct
   pushes to `main` are blocked.
 - The authoritative rulebook is the umbrella `AGENTS.md` in `opencharly/opencharly`. Do not restate
   its rules here.
